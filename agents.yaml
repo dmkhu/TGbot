@@ -1,9 +1,4 @@
 agents:
-  "analyst":
-    model: "qwen3.5:2b"
-    base_url: "http://localhost:11434/api/chat"
-    system_prompt: "You are an analyst. Based on the user's request, create a technical specification for the developer in English!"
-    temperature: 0.7
   "developer":
     model: "qwen3.5:2b"
     base_url: "http://localhost:11434/api/chat"

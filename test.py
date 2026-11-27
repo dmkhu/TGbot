@@ -5,7 +5,7 @@ developer = Agent.create("developer")
 tester = Agent.create("tester")
 
 FILE = "index.html"
-MESSAGE = "Create a website that features a light bulb you can turn on and off!"
+MESSAGE = "Сделай простой сайт витрина магазина"
 
 print("Разработчик взял в работу")
 code = developer.ask(MESSAGE)

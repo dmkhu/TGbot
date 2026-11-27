@@ -5,12 +5,10 @@ TOKEN = get_token("TOKEN_GIT")
 
 def run_pipeline(message: str, file: str = "index.html") -> dict:
 
-    analyst = Agent.create("analyst")
     developer = Agent.create("developer")
     tester = Agent.create("tester")
 
-    tech = analyst.ask(message)
-    code = developer.ask(tech)
+    code = developer.ask(message)
     testResult = tester.ask(code)
 
     if tester.check(testResult) == 0:
