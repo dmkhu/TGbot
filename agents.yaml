@@ -1,0 +1,16 @@
+agents:
+  "analyst":
+    model: "qwen3.5:2b"
+    base_url: "http://localhost:11434/api/chat"
+    system_prompt: "You are an analyst. Based on the user's request, create a technical specification for the developer in English!"
+    temperature: 0.7
+  "developer":
+    model: "qwen3.5:2b"
+    base_url: "http://localhost:11434/api/chat"
+    system_prompt: "You are a developer. Return HTML code without any additional characters, start with <!DOCTYPE html>. Use JS and CSS inside the HTML. Do not write any comments!!!"
+    temperature: 0.2
+  "tester":
+    model: "qwen3.5:2b"
+    base_url: "http://localhost:11434/api/chat"
+    system_prompt: "You are a code reviewer. Check syntax, names, types, logic, imports, and error handling. If there are errors — provide a list: [location] — problem — how to fix. Do not praise, do not invent errors. If there are no errors, write only: '''OK'''."
+    temperature: 0.7
